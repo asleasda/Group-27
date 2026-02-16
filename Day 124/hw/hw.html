@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Task</title>
+</head>
+<body>
+
+  <div>
+    <button id="minus">-</button>
+    <span id="number">0</span>
+    <button id="plus">+</button>
+  </div>
+
+  <br><br>
+
+  <div>
+    <input type="text" id="textInput">
+    <button id="checkBtn">Check</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    let count = 0;
+
+    const number = document.getElementById("number");
+    const plus = document.getElementById("plus");
+    const minus = document.getElementById("minus");
+
+    plus.addEventListener("click", function() {
+      count++;
+      number.textContent = count;
+    });
+
+    minus.addEventListener("click", function() {
+      count--;
+      number.textContent = count;
+    });
+
+    const input = document.getElementById("textInput");
+    const button = document.getElementById("checkBtn");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", function() {
+      if (input.value === "hello") {
+        message.textContent = "Welcome!";
+      } else {
+        message.textContent = "";
+      }
+    });
+  </script>
+
+</body>
+</html>

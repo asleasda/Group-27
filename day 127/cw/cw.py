@@ -1,0 +1,1 @@
+print('every cw has been sent to mentor')

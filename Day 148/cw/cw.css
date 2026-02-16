@@ -1,0 +1,207 @@
+body{
+    background-color:#ecf2ff;
+}
+
+
+
+
+.Main1{
+    position:relative;
+    left: 900px;
+    top:325px;
+    background-color:#4835f1;
+    height: 600px;
+    width:400px;
+    border-top-left-radius:30px;
+    border-bottom-left-radius: 30px;
+}
+
+#result{
+    color:#d7cbff;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+    position:relative;
+    top:40px;
+    font-size:25px;
+    font-weight: bold;
+}
+
+.Round{
+    background-color: #482ad8;
+    height:220px;
+    width:220px;
+    border-radius:1412312312312312px;
+    position:relative;
+    left:90px;
+    top:70px;
+}
+
+#circle{
+    color:white;
+    font-weight: bold;
+    font-family:arial;
+    font-size:70px;
+    position:relative;
+    left:70px;
+    top:65px;
+}
+
+#minic{
+    font-size:20px;
+    color:gray;
+    font-family:arial;
+    font-weight: bold;
+    position:relative;
+    top:80px;
+    left:75px;
+}
+
+#rate{
+    color:white;
+    font-size:35px;
+    font-family:arial;
+    font-weight:bold;
+    position:relative;
+    left:150px;
+    top:110px;
+}
+
+#minir{
+    color:#b7b3ff;
+    font-size:22px;
+    font-family:arial;
+    top:20px;
+    position:relative;
+    text-align:center;
+    top:150px;
+    
+
+}
+
+.Main2{
+    position:relative;
+    left:1300px;
+    top:-300px;
+      border-top-right-radius:30px;
+    border-bottom-right-radius: 30px;
+     background-color:white;
+    height: 600px;
+    width:400px;
+    
+
+}
+
+#Reaction{
+    font-size:25px;
+    color:#ba777f;
+    font-weight:bold;
+    font-family:arial;
+    width:350px;
+    height:50px;
+    background-color:#fff6f7;
+    border-radius:20px;
+    position:relative;
+   left:20px;
+}
+
+#Memory{
+ font-size:25px;
+    color:#eab55d;
+    font-weight:bold;
+    font-family:arial;
+    width:350px;
+    height:50px;
+    background-color:#fffaf4;
+    border-radius:20px;
+    position:relative;
+   left:20px;
+   
+}
+
+
+#Verbal{
+ font-size:25px;
+    color:#3e9585;
+    font-weight:bold;
+    font-family:arial;
+    width:350px;
+    height:50px;
+    background-color:#f2fdf9;
+    border-radius:20px;
+    position:relative;
+   left:20px;
+
+}
+
+#Visual{
+ font-size:25px;
+    color:#424c81;
+    font-weight:bold;
+    font-family:arial;
+    width:350px;
+    height:50px;
+    background-color:#f4f4fe;
+    border-radius:20px;
+    position:relative;
+   left:20px;
+}
+
+img{
+    position:relative;
+    top:10px;
+    height:25px;
+}
+
+p{
+    position:relative;
+    left:40px;
+    top:-45px;
+    
+}
+
+.Reactions{
+    position:relative;
+    top:100px;
+}
+
+
+.Numbers{
+    font-family:arial;
+    font-size:25px;
+    font-weight: bold;
+    position:relative;
+    top:-235px;
+    left:220px;
+}
+
+#button{
+    background-color:#303b59;
+    color:white;
+    font-weight:bold;
+    font-family:arial;
+    height:60px;
+    width:350px;
+    position:relative;
+    left:10px;
+    top:-230px;
+    align-items: center;
+    border-radius:123213121231323241313232430px;
+}
+
+h1{
+    font-size:20px;
+    position:relative;
+    left:130px;
+    top:20px;
+    
+}
+
+h2{
+    font-size:30px;
+    color:black;
+    font-weight:bold;
+    font-family:arial;
+    position:relative;
+    top:50px;
+    left:50px;
+}
